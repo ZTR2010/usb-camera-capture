@@ -1,0 +1,37 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 构建产物 ----
+build/
+build_out/
+build_work/
+dist/
+dist_portable/
+
+# ---- 运行时数据（照片、设置、日志）----
+照片/
+settings.json
+focus.json
+*.log
+打开文件夹记录.txt
+运行错误.txt
+selftest_result.json
+maximize_result.json
+
+# ---- 备份 / 临时 ----
+*.bak
+*.prev
+_tmp_*.py
+tmp/
+data/
+_pylib/
+_tools/PyInstaller/
+_tools/altgraph/
+_tools/packaging/
+_tools/win32ctypes/
+_tools/setuptools/
+_tools/_pyinstaller_hooks_contrib/
